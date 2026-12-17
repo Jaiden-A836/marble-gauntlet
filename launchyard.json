@@ -1,0 +1,92 @@
+{
+  "launchyard_version": "0.1.0",
+  "pack": "default",
+  "pack_version": "0.1.0",
+  "spec": {
+    "title": "Marble Gauntlet",
+    "slug": "marble-gauntlet",
+    "genre": "maze",
+    "seed": 99032053,
+    "os_target": "linux",
+    "edition": "python-desktop",
+    "language": "python",
+    "components": {
+      "hazard": {
+        "slot": "hazard",
+        "id": "chasers",
+        "name": "Chasers",
+        "desc": "Ghosts that head straight for you"
+      },
+      "movement": {
+        "slot": "movement",
+        "id": "tunnel_cruise",
+        "name": "Tunnel Cruiser",
+        "desc": "Cruise control with a tunnel linking both sides"
+      },
+      "rules": {
+        "slot": "rules",
+        "id": "power_pellets",
+        "name": "Power Pellets",
+        "desc": "Big pellets let you eat the ghosts",
+        "extra": {
+          "controls": "Arrow keys or W A S D to steer. Your hero keeps moving until it hits a wall.",
+          "intro": "Eat the big corner pellets to frighten the ghosts, then eat them for points."
+        }
+      },
+      "style": {
+        "slot": "style",
+        "id": "pixel",
+        "name": "Pixel Art",
+        "desc": "Hard-edged blocks like an old console",
+        "extra": {
+          "font": "\"Courier New\", Courier, monospace",
+          "frame": "solid",
+          "radius": "0px"
+        }
+      },
+      "theme": {
+        "slot": "theme",
+        "id": "amber_crt",
+        "name": "Amber CRT",
+        "desc": "Warm amber on near black, buzzing square-wave sound",
+        "extra": {
+          "accent": "#FFB000",
+          "bg": "#1A1200",
+          "danger": "#FF5A36",
+          "root": "110.0",
+          "scale": "0, 3, 5, 7, 10",
+          "tempo": "112",
+          "text": "#FFE8B0",
+          "wave": "Square"
+        }
+      }
+    },
+    "params": {
+      "hazards": 3,
+      "height": 13,
+      "hue_shift": -16,
+      "targets": 4,
+      "tick_ms": 142,
+      "tone_shift": -3,
+      "turn_limit": 1185,
+      "width": 20
+    },
+    "description": "Marble Gauntlet is a maze chase with Tunnel Cruiser movement, Chasers as hazards and Power Pellets rules. It gets harder as you play, keeps your best score and has sound synthesized in code. Python, native desktop window (tkinter); covered by tests, no extra dependencies."
+  },
+  "fingerprint": "392a426e4293a9827363d164de147df6ce97a0cadfee711f0324e61c9884efea",
+  "files": [
+    "pyproject.toml",
+    "main.py",
+    "marble_gauntlet/__init__.py",
+    "marble_gauntlet/__main__.py",
+    "marble_gauntlet/base.py",
+    "marble_gauntlet/game.py",
+    "marble_gauntlet/audio.py",
+    "marble_gauntlet/ui.py",
+    "tests/test_game.py",
+    "README.md",
+    ".gitignore",
+    ".github/workflows/ci.yml"
+  ],
+  "throwaway": false
+}
